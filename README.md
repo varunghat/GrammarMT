@@ -211,4 +211,13 @@ Metric outputs are saved to `data/icl_baseline/icl_baseline_metrics.json`.
 ## Citation
 
 ```bibtex
+@misc{ravikumar2026factorialstudysyntheticdata,
+      title={A Factorial Study of Synthetic Data Generation for Low-Resource Machine Translation using Grammar Books}, 
+      author={Varun Ghat Ravikumar and Sina Ahmadi and Lena Jäger and Rico Sennrich},
+      year={2026},
+      eprint={2607.22376},
+      archivePrefix={arXiv},
+      primaryClass={cs.CL},
+      url={https://arxiv.org/abs/2607.22376}, 
+}
 ```
